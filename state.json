@@ -1,6 +1,6 @@
 {
-  "last_checked": "2026-12-11T23:49:27.969944+09:00",
-  "last_change_detected": "2026-12-11T23:49:27.969944+09:00",
+  "last_checked": "2026-12-14T22:47:27.906033+09:00",
+  "last_change_detected": "2026-12-14T22:47:27.906033+09:00",
   "buildings": {
     "makia": {
       "name": "デュエット北千住マキア",
@@ -13,7 +13,6 @@
       "name": "デュエット北千住セレナ",
       "vacancy": true,
       "room_keys": [
-        "SUUMO:100540477643",
         "SUUMO:100540483498",
         "SUUMO:100540483555",
         "SUUMO:100540483829",
@@ -27,10 +26,6 @@
         "SUUMO:100540587429",
         "SUUMO:100540612343",
         "SUUMO:100540625331",
-        "SUUMO:100540715369",
-        "SUUMO:100540715881",
-        "SUUMO:100540716307",
-        "SUUMO:100540718758",
         "SUUMO:100541032285",
         "SUUMO:100541321024",
         "SUUMO:100541377227"
@@ -69,54 +64,6 @@
           "deposit": "14.3万円/14.3万円",
           "area": "57.67m²",
           "plan": "2LDK",
-          "floor": "",
-          "headline": "14.3万円 東京メトロ千代田線/北千住"
-        },
-        {
-          "source": "SUUMO",
-          "id": "100540718758",
-          "url": "https://suumo.jp/chintai/bc_100540718758/",
-          "rent": "14.3万円",
-          "admin": "14000円",
-          "deposit": "14.3万円/14.3万円",
-          "area": "57.67m²",
-          "plan": "2LDK",
-          "floor": "",
-          "headline": "14.3万円 東京メトロ千代田線/北千住"
-        },
-        {
-          "source": "SUUMO",
-          "id": "100540716307",
-          "url": "https://suumo.jp/chintai/bc_100540716307/",
-          "rent": "14.3万円",
-          "admin": "14000円",
-          "deposit": "14.3万円/14.3万円",
-          "area": "57.67m²",
-          "plan": "2SLDK",
-          "floor": "",
-          "headline": "14.3万円 東京メトロ千代田線/北千住"
-        },
-        {
-          "source": "SUUMO",
-          "id": "100540715881",
-          "url": "https://suumo.jp/chintai/bc_100540715881/",
-          "rent": "14.3万円",
-          "admin": "14000円",
-          "deposit": "14.3万円/14.3万円",
-          "area": "57.67m²",
-          "plan": "2SLDK",
-          "floor": "",
-          "headline": "14.3万円 東京メトロ千代田線/北千住"
-        },
-        {
-          "source": "SUUMO",
-          "id": "100540715369",
-          "url": "https://suumo.jp/chintai/bc_100540715369/",
-          "rent": "14.3万円",
-          "admin": "14000円",
-          "deposit": "14.3万円/14.3万円",
-          "area": "57.67m²",
-          "plan": "2SLDK",
           "floor": "",
           "headline": "14.3万円 東京メトロ千代田線/北千住"
         },
@@ -268,18 +215,6 @@
           "source": "SUUMO",
           "id": "100540483498",
           "url": "https://suumo.jp/chintai/bc_100540483498/",
-          "rent": "14.3万円",
-          "admin": "14000円",
-          "deposit": "14.3万円/14.3万円",
-          "area": "57.67m²",
-          "plan": "2LDK",
-          "floor": "",
-          "headline": "14.3万円 東京メトロ千代田線/北千住"
-        },
-        {
-          "source": "SUUMO",
-          "id": "100540477643",
-          "url": "https://suumo.jp/chintai/bc_100540477643/",
           "rent": "14.3万円",
           "admin": "14000円",
           "deposit": "14.3万円/14.3万円",
